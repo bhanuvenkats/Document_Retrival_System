@@ -1,0 +1,51 @@
+# Core framework for building document retrieval and RAG pipelines
+langchain
+
+# Community-contributed document loaders (required for PyPDFLoader and others)
+langchain_community
+
+# Vector database for storing and retrieving embeddings
+chromadb
+
+# FAISS: alternative vector store for efficient similarity search (CPU version)
+faiss-cpu
+
+# PDF loader for extracting text from PDF documents
+pypdf
+
+# OpenAI API (optional, for using LLMs to generate metadata summaries)
+openai
+
+# Tokenization utilities for chunking and processing text
+tiktoken
+
+# Additional utilities (optional, for data manipulation and processing)
+numpy
+pandas
+
+# Utility packages often required by LangChain submodules
+requests         # For HTTP requests (used by loaders and APIs)
+tqdm             # For progress bars
+tenacity         # For retry logic in API calls
+typing-extensions # For advanced type hints
+dataclasses-json # For serialization/deserialization
+pydantic         # For data validation and models
+
+# Additional dependencies required by LangChain, loaders, and vector stores
+SQLAlchemy         # ORM and database toolkit, required by ChromaDB and LangChain
+aiohttp            # Async HTTP client, used for async document loaders and APIs
+aiosignal          # Async signal handling, dependency for aiohttp
+aiohappyeyeballs   # Improves async DNS resolution, dependency for aiohttp
+frozenlist         # Immutable list, dependency for aiohttp
+greenlet           # Lightweight thread, dependency for SQLAlchemy
+httpx-sse          # Server-sent events for HTTPX, used in async streaming APIs
+langchain-classic  # Classic LangChain components, required by langchain_community
+langchain-text-splitters # Text splitting utilities for chunking documents
+multidict          # Multivalue dictionary, dependency for aiohttp
+propcache          # Property caching, dependency for aiohttp
+pydantic-settings  # Settings management for Pydantic models
+yarl               # URL parsing, dependency for aiohttp
+sentence-transformers
+faiss-cpu
+transformers
+
